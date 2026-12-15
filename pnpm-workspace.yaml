@@ -13,7 +13,7 @@ trustPolicy: no-downgrade
 
 overrides:
   "@secretlint/secretlint-rule-preset-recommend": "-"
-  "@types/node": "^24.0.0"
+  "@types/node": "^26.0.0"
   "@types/vscode": "1.74.0"
   "glob": "^15.0.5"
   "minimatch": "^11.0.11"
