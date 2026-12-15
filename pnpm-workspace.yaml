@@ -1,13 +1,13 @@
 allowBuilds:
   "@vscode/vsce-sign": true
-  keytar: true
 
 engineStrict: true
 
 minimumReleaseAge: 10080
 
 minimumReleaseAgeExclude:
-  - "@azure/identity@4.14.1"
+  - glob@15.0.5
+  - path-scurry@4.1.2
 
 trustPolicy: no-downgrade
 
@@ -16,10 +16,12 @@ trustPolicyExclude:
   - semver@5.7.2
 
 overrides:
+  "@secretlint/secretlint-rule-preset-recommend": "-"
   "@types/node": "^24.0.0"
   "@types/vscode": "1.74.0"
-  "minimatch": "^11.0.2"
-  "serialize-javascript": "^7.0.5"
+  "glob": "^15.0.5"
+  "minimatch": "^11.0.11"
+  "serialize-javascript": "^7.1.5"
   "typescript": "^6.0.3"
 
 verifyDepsBeforeRun: false
